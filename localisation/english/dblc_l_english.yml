@@ -1,0 +1,4 @@
+﻿l_english:
+ dblc_development_based_leader_cap:0 "Development-Based Leader Capacity"
+ dblc_development_based_leader_cap_desc:0 "The empire's development supports a larger administrative apparatus."
+ dblc_development_based_leader_cap_breakdown:0 "Source breakdown:\n    Ascension Perks: §Y+[Root.Owner.GetDblcAscensionPerkBonus]§!\n    Planetary Ascension: §Y+[Root.Owner.GetDblcPlanetaryAscensionBonus]§!\n    Population: §Y+[Root.Owner.GetDblcPopulationBonus]§!\n    Capital Colony: §Y+[Root.Owner.GetDblcCapitalColonyBonus]§!"

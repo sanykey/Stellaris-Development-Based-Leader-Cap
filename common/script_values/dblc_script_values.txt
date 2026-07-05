@@ -1,0 +1,56 @@
+@dblc_leader_cap_per_ascension_perk = 0.38
+@dblc_leader_cap_per_planetary_ascension_tier = 0.20
+@dblc_population_per_step = 1500
+@dblc_leader_cap_per_population_step = 0.10
+@dblc_capital_tier_2_bonus = 0.50
+@dblc_capital_tier_3_bonus = 1.00
+@dblc_capital_tier_4_bonus = 1.50
+
+# This = country
+dblc_ascension_perk_bonus = {
+	add = trigger:num_ascension_perks
+	mult = @dblc_leader_cap_per_ascension_perk
+}
+
+# This = country
+dblc_planetary_ascension_bonus = {
+	add = trigger:num_planetary_ascension_tiers
+	mult = @dblc_leader_cap_per_planetary_ascension_tier
+}
+
+# This = country
+dblc_population_bonus = {
+	complex_trigger_modifier = {
+		trigger = count_owned_pop_amount
+		mode = add
+	}
+	divide = @dblc_population_per_step
+	floor = yes
+	mult = @dblc_leader_cap_per_population_step
+}
+
+# This = country
+# Tier 5 special capitals retain the maximum tier 4 bonus.
+dblc_capital_colony_bonus = {
+	modifier = {
+		capital_scope = { capital_tier = 2 }
+		add = @dblc_capital_tier_2_bonus
+	}
+	modifier = {
+		capital_scope = { capital_tier = 3 }
+		add = @dblc_capital_tier_3_bonus
+	}
+	modifier = {
+		capital_scope = { capital_tier >= 4 }
+		add = @dblc_capital_tier_4_bonus
+	}
+}
+
+# This = country
+dblc_total_leader_cap_bonus = {
+	add = value:dblc_ascension_perk_bonus
+	add = value:dblc_planetary_ascension_bonus
+	add = value:dblc_population_bonus
+	add = value:dblc_capital_colony_bonus
+	floor = yes
+}

@@ -1,0 +1,24 @@
+defined_text = {
+	name = GetDblcTotalLeaderCapBonus
+	value = dblc_total_leader_cap_bonus
+}
+
+defined_text = {
+	name = GetDblcAscensionPerkBonus
+	value = dblc_ascension_perk_bonus
+}
+
+defined_text = {
+	name = GetDblcPlanetaryAscensionBonus
+	value = dblc_planetary_ascension_bonus
+}
+
+defined_text = {
+	name = GetDblcPopulationBonus
+	value = dblc_population_bonus
+}
+
+defined_text = {
+	name = GetDblcCapitalColonyBonus
+	value = dblc_capital_colony_bonus
+}

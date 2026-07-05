@@ -1,0 +1,20 @@
+# This = country
+on_game_start_country = {
+	events = {
+		dblc.1 # Initializes the development-based leader cap and its tooltip values.
+	}
+}
+
+# This = country
+on_monthly_pulse_country = {
+	events = {
+		dblc.1 # Refreshes the development-based leader cap after empire development changes.
+	}
+}
+
+# This = country
+on_ascension_perk_picked = {
+	events = {
+		dblc.1 # Immediately refreshes the leader cap after an ascension perk is picked.
+	}
+}

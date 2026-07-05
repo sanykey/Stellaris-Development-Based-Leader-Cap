@@ -1,0 +1,4 @@
+﻿l_russian:
+ dblc_development_based_leader_cap:0 "Лимит лидеров за развитие"
+ dblc_development_based_leader_cap_desc:0 "Развитие государства позволяет содержать более крупный управленческий аппарат."
+ dblc_development_based_leader_cap_breakdown:0 "Источники бонуса:\n    Бонусы стремления: §Y+[Root.Owner.GetDblcAscensionPerkBonus]§!\n    Планетарное возвышение: §Y+[Root.Owner.GetDblcPlanetaryAscensionBonus]§!\n    Население: §Y+[Root.Owner.GetDblcPopulationBonus]§!\n    Столичная колония: §Y+[Root.Owner.GetDblcCapitalColonyBonus]§!"

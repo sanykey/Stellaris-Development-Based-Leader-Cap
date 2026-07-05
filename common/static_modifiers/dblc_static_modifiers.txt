@@ -1,0 +1,6 @@
+dblc_development_based_leader_cap = {
+	icon = "gfx/interface/icons/modifiers/mod_country_leader_cap_add.dds"
+	custom_tooltip = dblc_development_based_leader_cap_breakdown
+	show_only_custom_tooltip = no
+	country_leader_cap_add = 1
+}

@@ -1,0 +1,72 @@
+namespace = dblc
+
+# Recalculate and cache every source of the development-based leader cap.
+# This = country
+country_event = {
+	id = dblc.1
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		is_country_type = default
+	}
+
+	immediate = {
+		set_variable = {
+			which = dblc_ascension_perk_bonus
+			value = value:dblc_ascension_perk_bonus
+		}
+		set_variable = {
+			which = dblc_planetary_ascension_bonus
+			value = value:dblc_planetary_ascension_bonus
+		}
+		set_variable = {
+			which = dblc_population_bonus
+			value = value:dblc_population_bonus
+		}
+		set_variable = {
+			which = dblc_capital_colony_bonus
+			value = value:dblc_capital_colony_bonus
+		}
+		set_variable = {
+			which = dblc_total_leader_cap_bonus
+			value = value:dblc_total_leader_cap_bonus
+		}
+
+		if = {
+			limit = {
+				NOT = {
+					check_variable = {
+						which = dblc_applied_leader_cap_bonus
+						value = dblc_total_leader_cap_bonus
+					}
+				}
+			}
+
+			if = {
+				limit = {
+					has_modifier = dblc_development_based_leader_cap
+				}
+				remove_modifier = dblc_development_based_leader_cap
+			}
+
+			if = {
+				limit = {
+					check_variable = {
+						which = dblc_total_leader_cap_bonus
+						value >= 1
+					}
+				}
+				add_modifier = {
+					modifier = dblc_development_based_leader_cap
+					multiplier = dblc_total_leader_cap_bonus
+				}
+			}
+
+			set_variable = {
+				which = dblc_applied_leader_cap_bonus
+				value = dblc_total_leader_cap_bonus
+			}
+		}
+	}
+}
